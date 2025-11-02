@@ -11,6 +11,9 @@
 // initialize a stack with a capacity
 void stack_init(operand_stack *s, int capacity)
 {
+    s->values = (double *) malloc(sizeof(double) * capacity); //Allocate memory for the stack
+    s->size = 0; //start out empty
+    s->capacity = capacity;  //store intital capacity
 }
 
 // push val onto the stack, growing the stack if needed
